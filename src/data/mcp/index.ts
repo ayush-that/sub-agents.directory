@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "SocialMediaScraper",
+    url: "https://socialmediascraper.org/docs/mcp/",
+    description:
+      "MIT Node.js stdio adapter for social-data request planning: three offline tools search a dated 197-operation snapshot, inspect inputs and preview unsent requests. A fourth execution tool is opt-in, disabled by default with a zero process budget. Enabling it sends request parameters and your API key to SocialMediaScraper and spends prepaid credits; estimates are not a billing cap. Install the GitHub v0.1.1 development-release archive from aistudio12/socialmediascraper-mcp-node, not an npm package name.",
+  },
 ];
