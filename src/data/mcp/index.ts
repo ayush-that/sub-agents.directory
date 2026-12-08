@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "IMBA Wallet",
+    url: "https://github.com/IMBAwallet/agent-mcp",
+    description:
+      "Hosted Streamable HTTP Docs and Ed25519 Spend MCP servers enabling AI agents to issue virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ digital gift cards from a prepaid balance with zero crypto-withdrawal endpoints.",
+  },
 ];
