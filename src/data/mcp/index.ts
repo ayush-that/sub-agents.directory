@@ -123,6 +123,5 @@ export default [
     url: "https://github.com/IMBAwallet/agent-mcp",
     description:
       "Hosted Streamable HTTP Docs and Ed25519 Spend MCP servers enabling AI agents to issue virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ digital gift cards from a prepaid balance with zero crypto-withdrawal endpoints.",
-    logo: "https://imbawallet.com/assets/imba_wallet_logo.png",
   },
 ];
