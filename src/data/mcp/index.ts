@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "Health Vietnam",
+    url: "https://github.com/healthvietnam/healthvietnam.com",
+    description:
+      "Zero-auth Remote Streamable HTTP MCP at https://healthvietnam.com/mcp with 5 read-only clinical tools, 5 installable SKILL.md skills, 16 free WHO Asia-Pacific calculators, and a 15-language health directory.",
+  },
 ];
