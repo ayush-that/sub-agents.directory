@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "Chroma Audio",
+    url: "https://github.com/haidood/chroma-audio-mcp",
+    description:
+      "Zero-auth public Streamable HTTP MCP server at https://chroma-cdn.chromaaudio.workers.dev/mcp (and MIT stdio bridge) with 6 read-only tools for searching 24 native Windows VST3/VST2 plugins, building DAW signal chains, quoting bundles, and verifying SHA-256 checksums. Listed in the Official MCP Registry as io.github.haidood/chroma-audio-mcp.",
+  },
 ];
