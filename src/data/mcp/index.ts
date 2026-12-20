@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "traxy",
+    url: "https://github.com/traxy-ai/traxy-plugin",
+    description:
+      "AI GTM engine for B2B teams with a hosted remote Streamable HTTP MCP server at https://api.traxy.ai/api/v1/mcp (OAuth) and MIT agent plugin to find B2B leads, run ICP prospecting MCP workflows, enrich contacts, and automate LinkedIn and email outbound.",
+  },
 ];
