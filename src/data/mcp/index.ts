@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "Facebook Profile Scraper",
+    url: "https://mcpize.com/mcp/facebook-profile-scraper-mcp",
+    description:
+      "20 read-only MCP tools for public Facebook profiles and Pages (followers, bio, email, phone, Page posts), Instagram profiles with bio emails and related accounts, TikTok videos, ads and trending, plus GitHub, Etsy, Upwork, Furnished Finder, BusinessesForSale, Douyin, expired domains and GLEIF. No source login. Free 50 calls/mo, Pro $9 for 1,111 calls, Business $29 for 3,580 calls.",
+  },
 ];
