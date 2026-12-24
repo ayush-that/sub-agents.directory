@@ -122,6 +122,6 @@ export default [
     name: "Chord",
     url: "https://getchord.xyz/docs/agents/mcp/",
     description:
-      "Hosted MCP server at https://api.getchord.xyz/v1/mcp, no key needed for data: DEX swap quotes and unsigned swap transactions on 7 EVM chains, token boards, candles, wallet PnL and smart money.",
+      "Hosted MCP server at https://api.getchord.xyz/v1/mcp, no key needed for data: DEX swap quotes and unsigned swap transactions on EVM chains, token boards, candles, wallet PnL and smart money.",
   },
 ];
