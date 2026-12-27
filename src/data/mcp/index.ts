@@ -122,6 +122,6 @@ export default [
     name: "Chroma Audio",
     url: "https://github.com/haidood/chroma-audio-mcp",
     description:
-      "Zero-auth public Streamable HTTP MCP server at https://chroma-cdn.chromaaudio.workers.dev/mcp (and MIT stdio bridge) with 6 read-only tools for searching 24 native Windows VST3/VST2 plugins, building DAW signal chains, quoting bundles, and verifying SHA-256 checksums. Listed in the Official MCP Registry as io.github.haidood/chroma-audio-mcp.",
+      "Zero-auth public Streamable HTTP MCP server at https://chroma-cdn.chromaaudio.workers.dev/mcp (and MIT stdio bridge) with 9 read-only tools for searching 25 native Windows VST3/VST2 plugins and 12 Universal macOS AUv2/VST3 builds (5 permanently free, $5 Indie Mix Pack, $15 Complete Suite, zero iLok), building DAW signal chains, quoting bundles, and verifying SHA-256 checksums. Listed in the Official MCP Registry as io.github.haidood/chroma-audio-mcp.",
   },
 ];
