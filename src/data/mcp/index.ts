@@ -118,4 +118,11 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "MartLLM",
+    url: "https://martllm.com/docs/mcp",
+    description:
+      "Hosted model marketplace with a remote Streamable HTTP MCP server at https://api.martllm.com/mcp (API key, or OAuth sign-in at /mcp/connect) and a keyless read-only one at https://api.martllm.com/mcp/public (list_models, get_model, quote). One OpenAI- and Anthropic-compatible API (https://api.martllm.com/v1) serves chat, image, video, music and speech models from third-party sellers. Paid, prepaid only: no free tier, $5 minimum top-up, billed per request, failed requests not billed; optional max_cost cap on endpoints that read it (/v1/messages does not, use a key-level limit there).",
+    logo: "https://martllm.com/favicon.ico",
+  },
 ];
