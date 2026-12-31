@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "Unhidea Research & Market Intelligence MCP",
+    url: "https://unhidea.com/en/mcp",
+    description:
+      "A strictly read-only hosted Finance & Equity Research MCP server at https://mcp.unhidea.com/mcp with 11 tools and 8 built-in research workflow prompts covering Wall Street research commentary, company fundamentals, live quotes, historical candlesticks, analyst consensus, and market themes. Supports OAuth 2.0 + PKCE or Bearer token (research:read scope).",
+  },
 ];
