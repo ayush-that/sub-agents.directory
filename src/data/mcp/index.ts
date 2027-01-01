@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "The Jobs API",
+    url: "https://thejobsapi.com/docs/mcp",
+    description:
+      "Search employer job postings by role and city across countries in Claude Code. Compare the original requirements and open application links. Connect your API plan for live searches or try the keyless demo with 500 US jobs refreshed daily.",
+  },
 ];
