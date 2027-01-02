@@ -118,4 +118,10 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "Zipline",
+    url: "https://zipline.fast/docs/mcp",
+    description:
+      "A hosted MCP server at https://zipline.fast/mcp for GitHub Actions jobs on Zipline's paid Linux runners. Agents can list runs, read job logs, rerun or cancel jobs, and check costs. Needs a Zipline account; sign in with GitHub.",
+  },
 ];
