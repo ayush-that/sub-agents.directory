@@ -139,6 +139,7 @@ console.log(
 );
 
 const catalogDir = path.join(process.cwd(), "public", "data");
+fs.rmSync(catalogDir, { recursive: true, force: true });
 fs.mkdirSync(path.join(catalogDir, "rules"), { recursive: true });
 fs.writeFileSync(path.join(catalogDir, "rules.json"), JSON.stringify({ data: rules }));
 for (const rule of rules) {
