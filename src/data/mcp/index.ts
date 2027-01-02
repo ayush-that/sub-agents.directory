@@ -118,4 +118,11 @@ export default [
     description:
       "An optional hosted search MCP at https://search.parallel.ai/mcp. Users must explicitly opt in before using it; user-provided search objectives, search queries, and requested URLs are sent to Parallel.",
   },
+  {
+    name: "Firecrawl",
+    url: "https://docs.firecrawl.dev/mcp-server",
+    description:
+      "Firecrawl is a data connector for AI agents, available as a hosted MCP server at https://mcp.firecrawl.dev/v2/mcp. It lets agents search the web, scrape pages into Markdown or structured data, and parse documents. With a Firecrawl API key it also reaches data providers through Firecrawl Alexandria (https://alexandria.firecrawl.dev).",
+    logo: "https://avatars.githubusercontent.com/u/135057108?v=4",
+  },
 ];
