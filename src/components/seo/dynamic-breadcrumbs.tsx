@@ -71,10 +71,13 @@ export function getRuleBreadcrumbs(rule: {
     .replace(/^-|-$/g, "");
 
   return [
-    { name: "Home", url: "https://sub-agents.directory" },
-    { name: "Agents", url: "https://sub-agents.directory/agents" },
-    { name: category, url: `https://sub-agents.directory/agents/${categorySlug}` },
-    { name: rule.title, url: `https://sub-agents.directory/${rule.slug}` },
+    { name: "Home", url: "https://ayush-that.github.io/sub-agents.directory" },
+    { name: "Agents", url: "https://ayush-that.github.io/sub-agents.directory/agents" },
+    {
+      name: category,
+      url: `https://ayush-that.github.io/sub-agents.directory/agents/${categorySlug}`,
+    },
+    { name: rule.title, url: `https://ayush-that.github.io/sub-agents.directory/${rule.slug}` },
   ];
 }
 
@@ -83,9 +86,12 @@ export function getRuleBreadcrumbs(rule: {
  */
 export function getCategoryBreadcrumbs(category: { name: string; slug: string }): BreadcrumbItem[] {
   return [
-    { name: "Home", url: "https://sub-agents.directory" },
-    { name: "Agents", url: "https://sub-agents.directory/agents" },
-    { name: category.name, url: `https://sub-agents.directory/agents/${category.slug}` },
+    { name: "Home", url: "https://ayush-that.github.io/sub-agents.directory" },
+    { name: "Agents", url: "https://ayush-that.github.io/sub-agents.directory/agents" },
+    {
+      name: category.name,
+      url: `https://ayush-that.github.io/sub-agents.directory/agents/${category.slug}`,
+    },
   ];
 }
 
@@ -94,10 +100,13 @@ export function getCategoryBreadcrumbs(category: { name: string; slug: string })
  */
 export function getToolBreadcrumbs(tool: { name: string; slug: string }): BreadcrumbItem[] {
   return [
-    { name: "Home", url: "https://sub-agents.directory" },
-    { name: "Agents", url: "https://sub-agents.directory/agents" },
-    { name: "Tools", url: "https://sub-agents.directory/agents/tools" },
-    { name: tool.name, url: `https://sub-agents.directory/agents/tools/${tool.slug}` },
+    { name: "Home", url: "https://ayush-that.github.io/sub-agents.directory" },
+    { name: "Agents", url: "https://ayush-that.github.io/sub-agents.directory/agents" },
+    { name: "Tools", url: "https://ayush-that.github.io/sub-agents.directory/agents/tools" },
+    {
+      name: tool.name,
+      url: `https://ayush-that.github.io/sub-agents.directory/agents/tools/${tool.slug}`,
+    },
   ];
 }
 
@@ -106,12 +115,12 @@ export function getToolBreadcrumbs(tool: { name: string; slug: string }): Breadc
  */
 export function getComparisonBreadcrumbs(rule1: string, rule2: string): BreadcrumbItem[] {
   return [
-    { name: "Home", url: "https://sub-agents.directory" },
-    { name: "Agents", url: "https://sub-agents.directory/agents" },
-    { name: "Compare", url: "https://sub-agents.directory/agents/compare" },
+    { name: "Home", url: "https://ayush-that.github.io/sub-agents.directory" },
+    { name: "Agents", url: "https://ayush-that.github.io/sub-agents.directory/agents" },
+    { name: "Compare", url: "https://ayush-that.github.io/sub-agents.directory/agents/compare" },
     {
       name: `${rule1} vs ${rule2}`,
-      url: `https://sub-agents.directory/agents/compare/${rule1.toLowerCase().replace(/\s+/g, "-")}-vs-${rule2.toLowerCase().replace(/\s+/g, "-")}`,
+      url: `https://ayush-that.github.io/sub-agents.directory/agents/compare/${rule1.toLowerCase().replace(/\s+/g, "-")}-vs-${rule2.toLowerCase().replace(/\s+/g, "-")}`,
     },
   ];
 }
@@ -121,10 +130,13 @@ export function getComparisonBreadcrumbs(rule1: string, rule2: string): Breadcru
  */
 export function getUseCaseBreadcrumbs(useCase: { name: string; slug: string }): BreadcrumbItem[] {
   return [
-    { name: "Home", url: "https://sub-agents.directory" },
-    { name: "Agents", url: "https://sub-agents.directory/agents" },
-    { name: "Use Cases", url: "https://sub-agents.directory/agents/for" },
-    { name: useCase.name, url: `https://sub-agents.directory/agents/for/${useCase.slug}` },
+    { name: "Home", url: "https://ayush-that.github.io/sub-agents.directory" },
+    { name: "Agents", url: "https://ayush-that.github.io/sub-agents.directory/agents" },
+    { name: "Use Cases", url: "https://ayush-that.github.io/sub-agents.directory/agents/for" },
+    {
+      name: useCase.name,
+      url: `https://ayush-that.github.io/sub-agents.directory/agents/for/${useCase.slug}`,
+    },
   ];
 }
 
@@ -133,8 +145,8 @@ export function getUseCaseBreadcrumbs(useCase: { name: string; slug: string }): 
  */
 export function getMcpBreadcrumbs(mcp: { name: string; slug: string }): BreadcrumbItem[] {
   return [
-    { name: "Home", url: "https://sub-agents.directory" },
-    { name: "MCP Servers", url: "https://sub-agents.directory/mcp" },
-    { name: mcp.name, url: `https://sub-agents.directory/mcp/${mcp.slug}` },
+    { name: "Home", url: "https://ayush-that.github.io/sub-agents.directory" },
+    { name: "MCP Servers", url: "https://ayush-that.github.io/sub-agents.directory/mcp" },
+    { name: mcp.name, url: `https://ayush-that.github.io/sub-agents.directory/mcp/${mcp.slug}` },
   ];
 }

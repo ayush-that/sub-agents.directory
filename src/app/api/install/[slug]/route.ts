@@ -2,7 +2,8 @@ import { rules } from "@/data/rules";
 
 export const dynamic = "force-static";
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || "https://sub-agents.directory";
+const BASE_URL =
+  process.env.NEXT_PUBLIC_APP_URL || "https://ayush-that.github.io/sub-agents.directory";
 const VALID_SLUG_PATTERN = /^[a-z0-9-]+$/;
 
 function sanitizeForBash(str: string): string {
