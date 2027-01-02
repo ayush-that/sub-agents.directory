@@ -137,3 +137,13 @@ fs.writeFileSync(contentOutPath, JSON.stringify(contentMap));
 console.log(
   `Generated content map (${Object.keys(contentMap).length} entries) → ${contentOutPath}`,
 );
+
+const catalogDir = path.join(process.cwd(), "public", "data");
+fs.mkdirSync(path.join(catalogDir, "rules"), { recursive: true });
+fs.writeFileSync(path.join(catalogDir, "rules.json"), JSON.stringify({ data: rules }));
+for (const rule of rules) {
+  const content = contentMap[rule.slug];
+  const file = path.join(catalogDir, "rules", rule.slug);
+  fs.writeFileSync(`${file}.json`, JSON.stringify({ data: { ...rule, content } }));
+  fs.writeFileSync(`${file}.md`, content);
+}

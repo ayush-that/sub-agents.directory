@@ -40,7 +40,7 @@ set -e
 
 AGENT_DIR="$HOME/.claude/agents"
 AGENT_NAME="${slug}"
-AGENT_URL="${BASE_URL}/api/download/${slug}"
+AGENT_URL="${BASE_URL}/data/rules/${slug}.md"
 TEMP_FILE=""
 
 # Cleanup function to remove temp file on failure

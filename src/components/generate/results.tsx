@@ -71,7 +71,7 @@ export function GeneratedResults({ result, input, onNew }: GeneratedResultsProps
       setIsSaving(false);
     }
 
-    const shareUrl = `https://ayush-that.github.io/sub-agents.directory/g/${slug}`;
+    const shareUrl = `${window.location.origin}/g/${slug}`;
     const text = encodeURIComponent(
       "Check out this sub-agent prompt I generated on Sub-Agents Directory!",
     );
@@ -85,9 +85,7 @@ export function GeneratedResults({ result, input, onNew }: GeneratedResultsProps
       return;
     }
     try {
-      await navigator.clipboard.writeText(
-        `https://ayush-that.github.io/sub-agents.directory/g/${savedSlug}`,
-      );
+      await navigator.clipboard.writeText(`${window.location.origin}/g/${savedSlug}`);
       toast.success("Link copied to clipboard!");
     } catch {
       toast.error("Failed to copy link");
