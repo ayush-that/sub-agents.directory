@@ -1,7 +1,7 @@
 import { cleanDescription } from "@/lib/utils";
 import type { Rule } from "@/data/rules/types";
 
-const BASE_URL = "https://sub-agents.directory";
+const BASE_URL = "https://ayush-that.github.io/sub-agents.directory";
 
 interface WebSiteSchemaProps {
   name?: string;

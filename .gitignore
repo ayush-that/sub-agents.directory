@@ -155,3 +155,4 @@ src/data/rules/generated-content.json
 .DS_Store
 .agents
 .claude
+public/data/

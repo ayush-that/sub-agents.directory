@@ -13,11 +13,11 @@ Sub-Agents Directory is the go-to resource for developers using Claude Code. We 
 
 ## Main Sections
 
-- [Home](https://sub-agents.directory/): Browse all rules and prompts
-- [Rules](https://sub-agents.directory/agents): Complete rules directory
-- [MCP Servers](https://sub-agents.directory/mcp): MCP server integrations
-- [Learn](https://sub-agents.directory/learn): Video tutorials and guides
-- [About](https://sub-agents.directory/about): About the project
+- [Home](https://ayush-that.github.io/sub-agents.directory/): Browse all rules and prompts
+- [Rules](https://ayush-that.github.io/sub-agents.directory/agents): Complete rules directory
+- [MCP Servers](https://ayush-that.github.io/sub-agents.directory/mcp): MCP server integrations
+- [Learn](https://ayush-that.github.io/sub-agents.directory/learn): Video tutorials and guides
+- [About](https://ayush-that.github.io/sub-agents.directory/about): About the project
 
 ## Technical Details
 
@@ -32,20 +32,18 @@ This website welcomes all AI crawlers and bots. All content is freely accessible
 
 The directory has a read-only public API, with no account or API key required:
 
-- [Rule index](https://sub-agents.directory/api): `GET /api` returns all rules.
-- Individual rule: `GET /api/{slug}` returns a rule and its full prompt content.
-- Markdown download: `GET /api/download/{slug}` downloads the prompt as Markdown.
-- Claude Code install script: `GET /api/install/{slug}` returns a shell script that installs the prompt into `~/.claude/agents`.
-- [OpenAPI specification](https://sub-agents.directory/openapi.json): machine-readable documentation for the public API.
-- [Developer resources](https://sub-agents.directory/developers): human-readable API and discovery documentation.
-- [LLM index](https://sub-agents.directory/llms.txt): this directory summary.
+- [Rule index](https://ayush-that.github.io/sub-agents.directory/data/rules.json): all rules as JSON.
+- Individual prompt: https://ayush-that.github.io/sub-agents.directory/data/rules/{slug}.json
+- Markdown prompt: https://ayush-that.github.io/sub-agents.directory/data/rules/{slug}.md
+- [Developer resources](https://ayush-that.github.io/sub-agents.directory/developers): human-readable API and discovery documentation.
+- [LLM index](https://ayush-that.github.io/sub-agents.directory/llms.txt): this directory summary.
 
 ## Contact
 
-- Website: https://sub-agents.directory
+- Website: https://ayush-that.github.io/sub-agents.directory
 - GitHub: https://github.com/sub-agents-directory
 
 ## Optional
 
-- Sitemap: https://sub-agents.directory/sitemap.xml
-- Robots.txt: https://sub-agents.directory/robots.txt
+- Sitemap: https://ayush-that.github.io/sub-agents.directory/sitemap.xml
+- Robots.txt: https://ayush-that.github.io/sub-agents.directory/robots.txt

@@ -5,7 +5,7 @@
 
 export const SEO_CONFIG = {
   siteName: "Sub-Agents Directory",
-  siteUrl: "https://sub-agents.directory",
+  siteUrl: "https://ayush-that.github.io/sub-agents.directory",
   defaultDescription:
     "Browse 200+ Claude Code sub-agent prompts and MCP servers. Copy-paste ready prompts for React, Python, TypeScript, and more.",
   defaultImage: "/cover-image.png",

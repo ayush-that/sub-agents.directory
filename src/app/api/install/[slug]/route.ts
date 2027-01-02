@@ -2,7 +2,8 @@ import { rules } from "@/data/rules";
 
 export const dynamic = "force-static";
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || "https://sub-agents.directory";
+const BASE_URL =
+  process.env.NEXT_PUBLIC_APP_URL || "https://ayush-that.github.io/sub-agents.directory";
 const VALID_SLUG_PATTERN = /^[a-z0-9-]+$/;
 
 function sanitizeForBash(str: string): string {
@@ -39,7 +40,7 @@ set -e
 
 AGENT_DIR="$HOME/.claude/agents"
 AGENT_NAME="${slug}"
-AGENT_URL="${BASE_URL}/api/download/${slug}"
+AGENT_URL="${BASE_URL}/data/rules/${slug}.md"
 TEMP_FILE=""
 
 # Cleanup function to remove temp file on failure

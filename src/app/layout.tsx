@@ -19,7 +19,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sub-agents.directory"),
+  metadataBase: new URL("https://ayush-that.github.io/sub-agents.directory"),
   title: {
     default: "Sub-Agents Directory",
     template: "%s | Sub-Agents Directory",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     title: "Sub-Agents Directory - Claude Code Prompts & MCP Servers",
     description:
       "Browse 200+ Claude Code sub-agent prompts and MCP servers. Copy-paste ready prompts for React, Python, TypeScript, and more.",
-    url: "https://sub-agents.directory",
+    url: "https://ayush-that.github.io/sub-agents.directory",
     siteName: "Sub-Agents Directory",
     locale: "en_US",
     type: "website",
@@ -107,7 +107,12 @@ export default function RootLayout({
     >
       <head>
         <link rel="alternate" type="text/plain" title="LLM-friendly index" href="/llms.txt" />
-        <link rel="alternate" type="application/json" title="OpenAPI specification" href="/openapi.json" />
+        <link
+          rel="alternate"
+          type="application/json"
+          title="OpenAPI specification"
+          href="/openapi.json"
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://www.youtube.com" />
